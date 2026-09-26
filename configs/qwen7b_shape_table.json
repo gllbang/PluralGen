@@ -1,0 +1,438 @@
+{
+  "schema": "pluralgen_shape_table_v1",
+  "memory_priority": false,
+  "entries": [
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 1,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 2,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 4,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 8,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 16,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 32,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 64,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 128,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 2,
+      "multiplicity_bucket": 1,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 2,
+      "multiplicity_bucket": 2,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 2,
+      "multiplicity_bucket": 4,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 2,
+      "multiplicity_bucket": 8,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 2,
+      "multiplicity_bucket": 16,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 2,
+      "multiplicity_bucket": 32,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 2,
+      "multiplicity_bucket": 64,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 4,
+      "multiplicity_bucket": 1,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 4,
+      "multiplicity_bucket": 2,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 4,
+      "multiplicity_bucket": 4,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 4,
+      "multiplicity_bucket": 8,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 4,
+      "multiplicity_bucket": 16,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 4,
+      "multiplicity_bucket": 32,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 8,
+      "multiplicity_bucket": 1,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 8,
+      "multiplicity_bucket": 2,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 8,
+      "multiplicity_bucket": 4,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 8,
+      "multiplicity_bucket": 8,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 8,
+      "multiplicity_bucket": 16,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 16,
+      "multiplicity_bucket": 1,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 16,
+      "multiplicity_bucket": 2,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 16,
+      "multiplicity_bucket": 4,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 16,
+      "multiplicity_bucket": 8,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 32,
+      "multiplicity_bucket": 1,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 32,
+      "multiplicity_bucket": 2,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 32,
+      "multiplicity_bucket": 4,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 64,
+      "multiplicity_bucket": 1,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 64,
+      "multiplicity_bucket": 2,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 128,
+      "multiplicity_bucket": 1,
+      "components": 1,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 1,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 2,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 4,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 8,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 16,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 32,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 64,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 1,
+      "multiplicity_bucket": 128,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 2,
+      "multiplicity_bucket": 1,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 2,
+      "multiplicity_bucket": 2,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 2,
+      "multiplicity_bucket": 4,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 2,
+      "multiplicity_bucket": 8,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 2,
+      "multiplicity_bucket": 16,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 2,
+      "multiplicity_bucket": 32,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 2,
+      "multiplicity_bucket": 64,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 4,
+      "multiplicity_bucket": 1,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 4,
+      "multiplicity_bucket": 2,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 4,
+      "multiplicity_bucket": 4,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 4,
+      "multiplicity_bucket": 8,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 4,
+      "multiplicity_bucket": 16,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 4,
+      "multiplicity_bucket": 32,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 8,
+      "multiplicity_bucket": 1,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 8,
+      "multiplicity_bucket": 2,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 8,
+      "multiplicity_bucket": 4,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 8,
+      "multiplicity_bucket": 8,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 8,
+      "multiplicity_bucket": 16,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 16,
+      "multiplicity_bucket": 1,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 16,
+      "multiplicity_bucket": 2,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 16,
+      "multiplicity_bucket": 4,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 16,
+      "multiplicity_bucket": 8,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 32,
+      "multiplicity_bucket": 1,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 32,
+      "multiplicity_bucket": 2,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 32,
+      "multiplicity_bucket": 4,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 64,
+      "multiplicity_bucket": 1,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 64,
+      "multiplicity_bucket": 2,
+      "components": 2,
+      "backend": "gemm_density"
+    },
+    {
+      "unique_rows": 128,
+      "multiplicity_bucket": 1,
+      "components": 2,
+      "backend": "gemm_density"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+sglang[all]==0.5.17
+nvtx>=0.2
+pyarrow>=20,<30
+pylatexenc==2.10
+sympy>=1.13,<2
