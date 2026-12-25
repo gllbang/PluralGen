@@ -2,10 +2,6 @@
 
 PluralGen implements particle-state folding for SMC decoding on SGLang.
 
-## License
-
-Original PluralGen code is licensed under MIT. Upstream SGLang files and bundled third-party components retain the licenses recorded in [NOTICE.md](NOTICE.md) and their nested `LICENSE` files.
-
 ## Setup
 
 ```bash
