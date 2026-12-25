@@ -4,7 +4,7 @@ PluralGen implements particle-state folding for SMC decoding on SGLang.
 
 ## Paper
 
-[OpenReview](https://openreview.net/forum?id=ZO2H1Fd3l7)
+[OpenReview](https://openreview.net/forum?id=FJ5FCggkhG)
 
 ## Setup
 
